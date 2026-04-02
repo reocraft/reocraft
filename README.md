@@ -8,7 +8,7 @@ I love low level programming languages spanning from C all to the way to assembl
 My preferred languages span across C, Java, C#, C++, Python, and R, with some experience in full javascript stack with React and NodeJS.
 I also enjoy using tools such as Davinci Resolve to edit videos, Aseprite to make sprites, and Procreate to make graphics designs.
 
-I have several projects here on Github, but some that I like are the following: CollegeMiner and FileSmasher.
+I have several projects here on Github, but some that I like are the following: [CollegeMiner](https://github.com/reocraft/collegeminer) and [GrinZip](https://github.com/reocraft/GrinZip).
 Here is also a link to my portfolio website! It's still very much a development in progress, but I hope you enjoy it!
 
 Fun facts about myself:
